@@ -1,0 +1,68 @@
+<html>
+	<head>
+		<title> Rolling Die App by Shailesh </title>
+		<style>
+			* {
+				text-align: center;
+				font-family: Arial, sans-serif;
+			}
+
+			body {
+				background-color: lightblue;
+				margin: 0;
+				padding: 0;
+			}
+
+			h1 {
+				color: darkblue;
+				margin-top: 30px;
+			}
+
+			input[type="submit"] {
+				background-color: green;
+				color: white;
+				padding: 12px 28px;
+				font-size: 18px;
+				border: none;
+				border-radius: 5px;
+				cursor: pointer;
+				margin-top: 15px;
+			}
+
+			input[type="submit"]:hover {
+				background-color: darkgreen;
+			}
+
+			img {
+				width: 350px;
+				height: auto;
+				margin-top: 25px;
+			}
+
+			p {
+				margin-top: 25px;
+				font-size: 16px;
+				color: black;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>🎲 Roll Die 🎲</h1>
+		<form onsubmit="roll()">
+			<input type="submit" value="Roll"/>
+		</form>
+		<img src="d1.png.png" id="im1"/>
+		
+		
+
+		<script>
+			function roll() {
+				event.preventDefault();
+				let im1 = document.getElementById("im1");
+				let images = ["d1.png.png", "d2.png.png", "d3.png.png", "d4.png.png", "d5.png.png", "d6.png.png"];
+				let r = parseInt(Math.random() * images.length);
+				im1.src = images[r];
+			}
+		</script>
+	</body>
+</html>
